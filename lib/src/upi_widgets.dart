@@ -3,6 +3,7 @@ import 'package:flutter/services.dart';
 import 'package:qr/qr.dart';
 
 import 'upi_strings.dart';
+import 'upi_tokens.dart';
 import 'upi_uri_builder.dart';
 
 class UpiQrMatrixView extends StatelessWidget {
@@ -16,7 +17,7 @@ class UpiQrMatrixView extends StatelessWidget {
     super.key,
     required this.data,
     this.size = 200,
-    this.foregroundColor = const Color(0xFF111827),
+    this.foregroundColor = upiQrInkColor,
     this.backgroundColor = Colors.white,
     this.quietZoneModules = 2,
   });
